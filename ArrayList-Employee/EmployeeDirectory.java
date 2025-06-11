@@ -22,9 +22,9 @@ public class EmployeeDirectory{
 			if(value.getId()==id){
 				iterator.remove();
 				found=true;
-
 			}
 		}
+		
 	}
 
 	public void sortEmployee(){

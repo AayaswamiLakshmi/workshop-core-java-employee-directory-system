@@ -1,11 +1,12 @@
-class Employee implements Comparable<Employee>{
-	String name;
-	int id;
-	String address;
-	String destination;
-	String designation;
+public class Employee implements Comparable<Employee>{
 
-	Employee(String name, int id, String address, String destination,String designation){
+	private String name;
+	private int id;
+	private String address;
+	private String destination;
+	private String designation;
+
+	public Employee(String name, int id, String address, String destination,String designation){
 	this.name=name;
 	this.id=id;
 	this.address=address;

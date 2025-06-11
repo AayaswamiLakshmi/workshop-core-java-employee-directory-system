@@ -1,4 +1,5 @@
 import java.util.Scanner;
+
 class EmployeeDirectorySystem{
 
 	public static void main(String[] args) {
@@ -16,6 +17,7 @@ class EmployeeDirectorySystem{
 		switch(operation){
 
 		case "ADD":
+			System.out.println("============Add method Started============");
 			System.out.println("Enter Employee Name:");
 			String name=sc.next();
 
@@ -33,21 +35,24 @@ class EmployeeDirectorySystem{
 
 			Employee emp = new Employee(name,id,address,destination,designation);
 			employeeDirectory.addEmployee(emp);
+			System.out.println("============Add method Ends============");
 
 			break;
 
 		case "REMOVE" :
+			System.out.println("============Remove method Starts============");
 			System.out.println("Enter Employee ID to Remove:"); 
 			int removeId=sc.nextInt();
 			employeeDirectory.removeEmployee(removeId);
+			
 
 			break;
 
 		case "SORT" :
-
+			System.out.println("============Sort method Starts============");
 			
 			employeeDirectory.sortEmployee();
-
+			System.out.println("============Sort method Ends============");
 			break;
 		default:
 

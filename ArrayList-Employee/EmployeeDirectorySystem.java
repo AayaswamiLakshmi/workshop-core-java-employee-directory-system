@@ -1,6 +1,6 @@
 import java.util.Scanner;
-class EmployeeDirectorySystem
-{
+class EmployeeDirectorySystem{
+
 	public static void main(String[] args) {
 		Scanner sc= new Scanner(System.in);
 		EmployeeDirectory employeeDirectory=new EmployeeDirectory();
@@ -8,12 +8,13 @@ class EmployeeDirectorySystem
 		boolean isContinue=false;
 
 		do{
+
 			System.out.println("Enter the Operation:(Add/Remove/Sort)");
 			String operation=sc.next();
 			operation=operation.toUpperCase();
 
-		switch(operation)
-		{
+		switch(operation){
+
 		case "ADD":
 			System.out.println("Enter Employee Name:");
 			String name=sc.next();
@@ -59,12 +60,13 @@ class EmployeeDirectorySystem
 		System.out.println("Do you want to continue? (yes/No)");
 			String decision=sc.next();
 
-			if(decision.equalsIgnoreCase("yes"))
-			{
+			if(decision.equalsIgnoreCase("yes")){
+
 				isContinue=true;
 			}
-			else if(decision.equalsIgnoreCase("no"))
-			{
+
+			else if(decision.equalsIgnoreCase("no")){
+				
 				isContinue=false;
 			}
 		

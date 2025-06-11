@@ -2,12 +2,10 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.Collections;
 
-public class EmployeeDirectory
-{
+public class EmployeeDirectory{
 	ArrayList<Employee> employeedir=new ArrayList<>();
 
-	public void addEmployee(Employee employee)
-	{
+	public void addEmployee(Employee employee){
 		employeedir.add(employee);
 	}
 
@@ -29,8 +27,7 @@ public class EmployeeDirectory
 		}
 	}
 
-	public void sortEmployee()
-	{
+	public void sortEmployee(){
 		System.out.println("Employee Details Before Swap: " +employeedir);
         Collections.sort(employeedir);
         System.out.println("Employee Details After Swap: "+employeedir);

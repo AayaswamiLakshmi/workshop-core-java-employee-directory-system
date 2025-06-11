@@ -37,8 +37,8 @@ class Employee implements Comparable<Employee>{
     return "[name: " + name + ", id: " + id + ", address: " + address + ", destination: " + destination + ", designation: " + designation + "]";
     }
 
-    public int compareTo(Employee other)
-    {
+    public int compareTo(Employee other){
+    	
     	return Integer.compare(this.id, other.id);
     }
 

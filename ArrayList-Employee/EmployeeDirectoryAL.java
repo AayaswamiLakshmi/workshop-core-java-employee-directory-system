@@ -2,7 +2,7 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.Collections;
 
-public class EmployeeDirectory{
+public class EmployeeDirectoryAL{
 	ArrayList<Employee> employeedir=new ArrayList<>();
 
 	public void addEmployee(Employee employee){

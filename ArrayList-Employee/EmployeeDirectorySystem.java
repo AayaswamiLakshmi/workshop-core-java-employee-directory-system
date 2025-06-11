@@ -4,7 +4,7 @@ class EmployeeDirectorySystem{
 
 	public static void main(String[] args) {
 		Scanner sc= new Scanner(System.in);
-		EmployeeDirectory employeeDirectory=new EmployeeDirectory();
+		EmployeeDirectoryAL employeeDirectory=new EmployeeDirectoryAL();
 
 		boolean isContinue=false;
 
